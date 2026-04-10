@@ -1,0 +1,48 @@
+﻿🎮 Game Project (C++)
+
+This is a C++ game project built using Microsoft Visual Studio. The project is organized as a solution containing a single game project.
+
+📁 Project Structure
+
+- `gameeeeeeeeeeeeeeeeeeeeeeeee.slnx` → Solution file
+- `gameeeeeeeeeeeeeeeeeeeeeeeee/` → Main project folder
+- `.vcxproj` → Visual Studio C++ project file
+
+⚙️ Requirements
+
+- Microsoft Visual Studio (2019 or later recommended)
+- C++ Development Tools installed
+- Windows OS
+
+🚀 How to Run
+
+1. Open Visual Studio
+2. Click on **Open a project or solution**
+3. Select the `.slnx` file
+4. Choose configuration:
+   - `x64` or `x86`
+5. Click **Run (▶)** or press `Ctrl + F5`
+
+🧠 Features
+
+- Built using C++
+- Supports multiple architectures (x64 and x86)
+- Structured using Visual Studio solution system
+
+🛠 Technologies Used
+
+- C++
+- Visual Studio IDE
+
+📌 Notes
+
+- Make sure all dependencies (if any) are properly installed.
+- If the project includes graphics or external libraries, ensure they are configured correctly.
+
+👨‍💻 Author
+
+Wali Ahmed
+
+---
+
+⭐ If you like this project, consider giving it a star!
